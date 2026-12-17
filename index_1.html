@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>팔도장사왕_마창진편</title>
+<meta name="description" content="마산·진해·창원에서 푸드트럭을 몰며 동네를 살리는 경영 게임. 설치 없이 브라우저에서 바로 무료로 플레이해요.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="팔도장사왕_마창진편">
+<meta property="og:title" content="팔도 장사왕 마창진편">
+<meta property="og:description" content="마산·진해·창원에서 푸드트럭을 몰며 동네를 살리는 경영 게임. 설치 없이 바로 무료 플레이!">
+<meta property="og:url" content="https://uhahah01.github.io/paldo-machangjin/">
+<meta property="og:image" content="https://uhahah01.github.io/paldo-machangjin/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="팔도 장사왕 마창진편 — 국화 꽃밭 앞 푸드트럭">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="팔도 장사왕 마창진편">
+<meta name="twitter:description" content="마산·진해·창원에서 푸드트럭을 몰며 동네를 살리는 경영 게임. 설치 없이 바로 무료 플레이!">
+<meta name="twitter:image" content="https://uhahah01.github.io/paldo-machangjin/og.png">
+<meta name="theme-color" content="#101820">
+  <script type="module" crossorigin src="./assets/index-CdBuSWch.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CeDobK1s.css">
+</head>
+<body>
+<div class="app" id="app" data-region="masan">
+  <header class="hud">
+    <div class="where"><span class="disp" id="hudRegion">마산</span><small id="hudDay">1일차 · 영업 전</small></div>
+    <span class="pill money" id="hudMoney">0원</span>
+    <button class="pill" id="muteBtn" type="button" aria-label="소리 켜기/끄기">🔊</button>
+  </header>
+
+  <section class="scene" id="scene" aria-label="푸드트럭 앞 거리">
+    <svg class="bg" id="bg" viewBox="0 0 400 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+    <div class="clock" aria-hidden="true"><i id="clockBar"></i></div>
+    <div class="goal" id="hudRep">목표</div>
+    <button class="wx" id="wx" type="button" aria-label="오늘 날씨"></button>
+    <div class="rain" aria-hidden="true"></div>
+    <svg class="truck" id="truck" viewBox="0 0 170 132" aria-hidden="true"></svg>
+    <div class="queue" id="queue"></div>
+    <div class="idle" id="idle"><button class="btn" id="openBtn">영업 시작 (2분)</button></div>
+  </section>
+
+  <section class="panel" id="kitchen" aria-label="주방">
+    <div class="lbl">만들기 — 눌러서 굽고, 다 되면 쟁반에 올라가요</div>
+    <div class="row" id="cooks"></div>
+    <div class="lbl">쟁반 — 손님을 누르면 주문한 메뉴를 건네요</div>
+    <div class="tray" id="tray"></div>
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="메뉴">
+    <button role="tab" id="tab-ing" aria-selected="false" data-tab="ing">재료</button>
+    <button role="tab" id="tab-up" aria-selected="true" data-tab="up">업그레이드</button>
+    <button role="tab" id="tab-cards" aria-selected="false" data-tab="cards">도감</button>
+    <button role="tab" id="tab-map" aria-selected="false" data-tab="map">지도</button>
+    <button role="tab" id="tab-shop" aria-selected="false" data-tab="shop">상점</button>
+  </nav>
+  <section class="panel" id="tabPanel" role="tabpanel"></section>
+</div>
+
+<div class="ov" id="ov" hidden><div class="sheet" id="sheet"></div></div>
+
+
+</body>
+</html>
